@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@n8n/n8n-nodes-langchain": "^0.3.0"
+  }
+}
