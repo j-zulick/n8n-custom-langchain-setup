@@ -1,5 +1,5 @@
 {
   "dependencies": {
-    "@n8n/n8n-nodes-langchain": "^0.3.0"
+    "@n8n/n8n-nodes-langchain": "^3.7.5"
   }
 }

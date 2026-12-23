@@ -16,9 +16,12 @@ In addition to managing memory buffers in n8n, this setup supports storing and r
 
 ## Installation
 
-To install the required package for this custom node, run:
+Current n8n releases already include these nodes, so a normal n8n install needs nothing extra. The node is now called **Simple Memory** in the editor.
+
+To install the package on its own, run:
 
 ```bash
 npm install @n8n/n8n-nodes-langchain
-README_v2.md
+```
 
+This repository has no lock file. It holds no code that runs, and a saved lock file only pins old dependency versions. Run `npm audit` after installing: some advisories come from the package's own dependencies and need a fix upstream.
